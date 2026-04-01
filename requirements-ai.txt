@@ -1,0 +1,5 @@
+-r requirements.txt
+transformers>=4.40
+# Needed by most Transformers pipelines. Install a PyTorch wheel appropriate for your machine.
+# See: https://pytorch.org/get-started/locally/
+torch

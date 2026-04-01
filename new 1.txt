@@ -1,0 +1,2 @@
+cd C:\Users\UMAR FARUKH\OneDrive\Desktop\CppToJavaTranspiler
+streamlit run frontend/app.py
